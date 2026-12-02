@@ -1,8 +1,7 @@
 """
 Command-line interface for fileherder using Rich.
 
-Provides a CLI for file management operations with progress bars,
-tables, and colors.
+Provides a CLI for file management operations with tables and colors.
 """
 
 from __future__ import annotations

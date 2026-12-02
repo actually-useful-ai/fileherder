@@ -9,7 +9,7 @@ directories by file type, and running batch file operations.
 - **File Organization** - Automatic categorization by file type
 - **Batch Operations** - Validated move, copy, delete, and rename operations
 - **Type Detection** - File type classification
-- **Rich CLI** - Terminal tables and progress bars (optional)
+- **Rich CLI** - Terminal tables (optional)
 - **Zero Required Dependencies** - Core functionality works standalone
 
 ## Installation
@@ -259,7 +259,7 @@ fileherder is designed with minimal dependencies:
 - **CLI module** (`cli.py`) - Optional Rich interface
 
 This allows the package to be used in environments where installing
-dependencies is difficult. Rich adds terminal tables and progress bars to the CLI.
+dependencies is difficult. Rich adds terminal tables to the CLI.
 
 ## Extracted from cleanupx
 
