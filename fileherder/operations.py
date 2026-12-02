@@ -3,8 +3,6 @@ Batch file operations for fileherder.
 
 Provides safe, validated operations for moving, copying, deleting,
 and renaming multiple files at once.
-
-Author: Luke Steuber
 """
 
 from __future__ import annotations
