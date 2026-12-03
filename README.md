@@ -92,9 +92,8 @@ fileherder automatically categorizes files into:
 
 ## File-operation boundaries
 
-The November 7 audit safeguards merged into `master` on November 19, 2026.
-The source version is 1.0.3; the published 1.0.2 artifacts examined in the audit
-lack these safeguards. See [tested findings and artifact evidence](docs/AUDIT-2026-11-07.md).
+I use the [file-operation and compatibility guide](docs/AUDIT-2026-11-07.md)
+for input requirements, overwrite behavior, and filesystem limits.
 
 - Mutation helpers accept regular files, refuse source links/directories, and
   treat dangling destination links as occupied names. Rename targets must be
