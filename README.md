@@ -14,6 +14,17 @@ directories by file type, and running batch file operations.
 
 ## Installation
 
+I install from source for the deletion safeguards described below. The published
+PyPI 1.0.2 package does not include them.
+
+```bash
+git clone https://github.com/actually-useful-ai/fileherder.git
+cd fileherder
+pip install '.[cli]'
+```
+
+For the published package:
+
 ```bash
 # Basic installation (no dependencies)
 pip install fileherder
@@ -93,7 +104,8 @@ fileherder automatically categorizes files into:
 ## File-operation boundaries
 
 I use the [file-operation and compatibility guide](docs/AUDIT-2026-11-07.md)
-for input requirements, overwrite behavior, and filesystem limits.
+for this checkout's input requirements, overwrite behavior, and filesystem
+limits. The safeguards below are absent from the published PyPI 1.0.2 package.
 
 - Mutation helpers accept regular files, refuse source links/directories, and
   treat dangling destination links as occupied names. Rename targets must be

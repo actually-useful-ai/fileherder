@@ -12,7 +12,7 @@ This package extracts the core file management functionality from cleanupx.
 MIT License
 """
 
-__version__ = "1.0.3"
+__version__ = "1.0.2"
 __author__ = "Luke Steuber"
 __email__ = "luke@lukesteuber.com"
 __license__ = "MIT"
