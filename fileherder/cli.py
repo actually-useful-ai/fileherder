@@ -1,10 +1,7 @@
 """
 Command-line interface for fileherder using Rich.
 
-Provides an interactive, visually appealing CLI for all file management
-operations with progress bars, tables, and colors.
-
-Author: Luke Steuber
+Provides a CLI for file management operations with tables and colors.
 """
 
 from __future__ import annotations
@@ -358,7 +355,7 @@ Examples:
   # Show directory statistics
   fileherder stats /data
 
-MIT License by Luke Steuber
+MIT License
         """
     )
 

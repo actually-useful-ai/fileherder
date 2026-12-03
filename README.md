@@ -1,33 +1,39 @@
 # fileherder
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Status: Active](https://img.shields.io/badge/status-active-success.svg)]()
-
-**Lightweight File Management Utilities**
-
-A focused Python package for essential file management operations without heavy dependencies.
+fileherder is a Python library and CLI for finding duplicate files, organizing
+directories by file type, and running batch file operations.
 
 ## Features
 
 - **Duplicate Detection** - Hash-based duplicate finding with SHA256
 - **File Organization** - Automatic categorization by file type
 - **Batch Operations** - Validated move, copy, delete, and rename operations
-- **Type Detection** - Smart file type classification
-- **Rich CLI** - Beautiful terminal interface (optional)
+- **Type Detection** - File type classification
+- **Rich CLI** - Terminal tables (optional)
 - **Zero Required Dependencies** - Core functionality works standalone
 
 ## Installation
+
+I install from source for the deletion safeguards described below. The published
+PyPI 1.0.2 package does not include them.
+
+```bash
+git clone https://github.com/actually-useful-ai/fileherder.git
+cd fileherder
+pip install '.[cli]'
+```
+
+For the published package:
 
 ```bash
 # Basic installation (no dependencies)
 pip install fileherder
 
 # With Rich CLI (recommended)
-pip install fileherder[cli]
+pip install 'fileherder[cli]'
 
 # Development install
-pip install fileherder[dev]
+pip install 'fileherder[dev]'
 ```
 
 ## Quick Start
@@ -97,8 +103,9 @@ fileherder automatically categorizes files into:
 
 ## File-operation boundaries
 
-The November 7 audit fixes are on a private local branch. The existing PyPI
-1.0.2 release does not contain them; see [tested findings and artifact evidence](docs/AUDIT-2026-11-07.md).
+I use the [file-operation and compatibility guide](docs/AUDIT-2026-11-07.md)
+for this checkout's input requirements, overwrite behavior, and filesystem
+limits. The safeguards below are absent from the published PyPI 1.0.2 package.
 
 - Mutation helpers accept regular files, refuse source links/directories, and
   treat dangling destination links as occupied names. Rename targets must be
@@ -245,7 +252,7 @@ git clone https://github.com/actually-useful-ai/fileherder.git
 cd fileherder
 
 # Install with dev dependencies
-pip install -e .[dev]
+pip install -e '.[dev,cli]'
 
 # Run tests
 pytest tests/ -v
@@ -263,7 +270,7 @@ fileherder is designed with minimal dependencies:
 - **CLI module** (`cli.py`) - Optional Rich interface
 
 This allows the package to be used in environments where installing
-dependencies is difficult, while still offering a beautiful CLI when Rich is available.
+dependencies is difficult. Rich adds terminal tables to the CLI.
 
 ## Extracted from cleanupx
 
@@ -272,33 +279,6 @@ cleanupx project, without LLM dependencies or complex integrations.
 
 ## License
 
-MIT License
+[MIT License](LICENSE).
 
 Copyright (c) 2024 Luke Steuber
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-## Author
-
-**Luke Steuber**
-
-- Website: [lukesteuber.com](https://lukesteuber.com)
-- Email: luke@dr.eamer.dev
-- Bluesky: [@lukesteuber.com](https://bsky.app/profile/lukesteuber.com)
-- LinkedIn: [lukesteuber](https://www.linkedin.com/in/lukesteuber/)

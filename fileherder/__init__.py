@@ -7,10 +7,9 @@ A focused file management package providing essential operations:
 - Batch file operations
 - File type detection
 
-This package extracts the core functionality from cleanupx without
-AI dependencies, providing fast, reliable file management tools.
+This package extracts the core file management functionality from cleanupx.
 
-MIT License by Luke Steuber
+MIT License
 """
 
 __version__ = "1.0.2"

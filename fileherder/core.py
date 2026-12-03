@@ -6,8 +6,6 @@ This module provides the essential classes for file operations:
 - FileOrganizer: Directory organization by type
 - FileTypeDetector: File type classification
 - FileHerder: Unified interface for all operations
-
-Author: Luke Steuber
 """
 
 from __future__ import annotations
